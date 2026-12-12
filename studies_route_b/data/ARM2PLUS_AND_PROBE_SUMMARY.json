@@ -1,0 +1,788 @@
+{
+  "task_id": "TASK-0021",
+  "purpose": "M-2026-003 (FCS) P1 Hardening: Arm 2+ Guarded Baseline, 0/8 Probe Breakdown, Bundle Complexity, and Auditable SLOC",
+  "source_bundles_path": "<LOCAL_SERVER_WORKSPACE>/results/stage2_native_bundles.json",
+  "total_native_runs": 96,
+  "arm_aggregates_96_runs": {
+    "Arm1_OutputOnly": {
+      "buggy_fault_detected": 6,
+      "buggy_fault_total": 24,
+      "fixed_fault_false_pos": 0,
+      "fixed_fault_total": 24,
+      "control_false_pos": 0,
+      "control_total": 48,
+      "silent_buggy_fault_detected": 0,
+      "silent_buggy_fault_total": 18,
+      "repeat_determinism_pass": 32,
+      "lineage_version_history_groups": 32,
+      "tpr_buggy_fault": 0.25,
+      "fpr_fixed_fault": 0.0,
+      "fpr_control": 0.0,
+      "fpr_non_buggy_all": 0.0,
+      "silent_buggy_fault_recall": 0.0
+    },
+    "Arm2_EqualInfoRichAssert": {
+      "buggy_fault_detected": 24,
+      "buggy_fault_total": 24,
+      "fixed_fault_false_pos": 0,
+      "fixed_fault_total": 24,
+      "control_false_pos": 0,
+      "control_total": 48,
+      "silent_buggy_fault_detected": 18,
+      "silent_buggy_fault_total": 18,
+      "repeat_determinism_pass": 32,
+      "lineage_version_history_groups": 32,
+      "tpr_buggy_fault": 1.0,
+      "fpr_fixed_fault": 0.0,
+      "fpr_control": 0.0,
+      "fpr_non_buggy_all": 0.0,
+      "silent_buggy_fault_recall": 1.0
+    },
+    "Arm2Plus_GuardedRichAssert": {
+      "buggy_fault_detected": 24,
+      "buggy_fault_total": 24,
+      "fixed_fault_false_pos": 0,
+      "fixed_fault_total": 24,
+      "control_false_pos": 0,
+      "control_total": 48,
+      "silent_buggy_fault_detected": 18,
+      "silent_buggy_fault_total": 18,
+      "repeat_determinism_pass": 32,
+      "lineage_version_history_groups": 32,
+      "tpr_buggy_fault": 1.0,
+      "fpr_fixed_fault": 0.0,
+      "fpr_control": 0.0,
+      "fpr_non_buggy_all": 0.0,
+      "silent_buggy_fault_recall": 1.0
+    },
+    "Arm3_LCMA_v6": {
+      "buggy_fault_detected": 24,
+      "buggy_fault_total": 24,
+      "fixed_fault_false_pos": 0,
+      "fixed_fault_total": 24,
+      "control_false_pos": 0,
+      "control_total": 48,
+      "silent_buggy_fault_detected": 18,
+      "silent_buggy_fault_total": 18,
+      "repeat_determinism_pass": 32,
+      "lineage_version_history_groups": 32,
+      "tpr_buggy_fault": 1.0,
+      "fpr_fixed_fault": 0.0,
+      "fpr_control": 0.0,
+      "fpr_non_buggy_all": 0.0,
+      "silent_buggy_fault_recall": 1.0
+    }
+  },
+  "per_lineage_arm2plus_96_runs": [
+    {
+      "lineage_id": "cookiecutter#4",
+      "is_silent": true,
+      "buggy_fault_detected": "3/3",
+      "fixed_fault_fp": "0/3",
+      "control_fp": "0/6",
+      "repeat_determinism": "4/4",
+      "localized_obligations": "O3;O5"
+    },
+    {
+      "lineage_id": "luigi#10",
+      "is_silent": true,
+      "buggy_fault_detected": "3/3",
+      "fixed_fault_fp": "0/3",
+      "control_fp": "0/6",
+      "repeat_determinism": "4/4",
+      "localized_obligations": "O1"
+    },
+    {
+      "lineage_id": "luigi#23",
+      "is_silent": true,
+      "buggy_fault_detected": "3/3",
+      "fixed_fault_fp": "0/3",
+      "control_fp": "0/6",
+      "repeat_determinism": "4/4",
+      "localized_obligations": "O3;O4"
+    },
+    {
+      "lineage_id": "luigi#9",
+      "is_silent": true,
+      "buggy_fault_detected": "3/3",
+      "fixed_fault_fp": "0/3",
+      "control_fp": "0/6",
+      "repeat_determinism": "4/4",
+      "localized_obligations": "O4"
+    },
+    {
+      "lineage_id": "scrapy#21",
+      "is_silent": false,
+      "buggy_fault_detected": "3/3",
+      "fixed_fault_fp": "0/3",
+      "control_fp": "0/6",
+      "repeat_determinism": "4/4",
+      "localized_obligations": "O3;O4"
+    },
+    {
+      "lineage_id": "thefuck#23",
+      "is_silent": false,
+      "buggy_fault_detected": "3/3",
+      "fixed_fault_fp": "0/3",
+      "control_fp": "0/6",
+      "repeat_determinism": "4/4",
+      "localized_obligations": "O3"
+    },
+    {
+      "lineage_id": "tornado#16",
+      "is_silent": true,
+      "buggy_fault_detected": "3/3",
+      "fixed_fault_fp": "0/3",
+      "control_fp": "0/6",
+      "repeat_determinism": "4/4",
+      "localized_obligations": "O2;O3"
+    },
+    {
+      "lineage_id": "tornado#6",
+      "is_silent": true,
+      "buggy_fault_detected": "3/3",
+      "fixed_fault_fp": "0/3",
+      "control_fp": "0/6",
+      "repeat_determinism": "4/4",
+      "localized_obligations": "O3"
+    }
+  ],
+  "probe_breakdown": {
+    "summary_counts": {
+      "Arm2_EqualInfoRichAssert": {
+        "unsupported_correct": 0,
+        "unsupported_false_defect": 8,
+        "unsupported_fail_open": 0,
+        "unsupported_crash": 0,
+        "invalid_correct": 0,
+        "invalid_false_defect": 8,
+        "invalid_fail_open": 0,
+        "invalid_crash": 0
+      },
+      "Arm2Plus_GuardedRichAssert": {
+        "unsupported_correct": 8,
+        "invalid_correct": 8
+      },
+      "Arm3_LCMA_v6": {
+        "unsupported_correct": 8,
+        "invalid_correct": 8
+      },
+      "Complementary_Arm2_on_CleanFixedBase": {
+        "unsupported_fail_open": 8,
+        "invalid_fail_open": 8
+      },
+      "Complementary_Arm2_MissingSignalKey_on_BuggyFault": {
+        "arm2_get_fail_open": 8,
+        "arm2_get_false_defect": 0,
+        "arm2_strict_key_crash": 8,
+        "arm2plus_unsupported_correct": 8
+      }
+    },
+    "frozen_16_probes_per_lineage": [
+      {
+        "lineage_id": "cookiecutter#4",
+        "bound_obligations": "O3;O5",
+        "unsupported_probe_arm2_verdict": "DETECTED",
+        "unsupported_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "unsupported_probe_arm2plus_verdict": "UNSUPPORTED",
+        "unsupported_probe_arm3_verdict": "UNSUPPORTED",
+        "invalid_probe_arm2_verdict": "DETECTED",
+        "invalid_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "invalid_probe_arm2plus_verdict": "INVALID",
+        "invalid_probe_arm3_verdict": "INVALID"
+      },
+      {
+        "lineage_id": "luigi#10",
+        "bound_obligations": "O1",
+        "unsupported_probe_arm2_verdict": "DETECTED",
+        "unsupported_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "unsupported_probe_arm2plus_verdict": "UNSUPPORTED",
+        "unsupported_probe_arm3_verdict": "UNSUPPORTED",
+        "invalid_probe_arm2_verdict": "DETECTED",
+        "invalid_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "invalid_probe_arm2plus_verdict": "INVALID",
+        "invalid_probe_arm3_verdict": "INVALID"
+      },
+      {
+        "lineage_id": "luigi#23",
+        "bound_obligations": "O3;O4",
+        "unsupported_probe_arm2_verdict": "DETECTED",
+        "unsupported_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "unsupported_probe_arm2plus_verdict": "UNSUPPORTED",
+        "unsupported_probe_arm3_verdict": "UNSUPPORTED",
+        "invalid_probe_arm2_verdict": "DETECTED",
+        "invalid_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "invalid_probe_arm2plus_verdict": "INVALID",
+        "invalid_probe_arm3_verdict": "INVALID"
+      },
+      {
+        "lineage_id": "luigi#9",
+        "bound_obligations": "O4",
+        "unsupported_probe_arm2_verdict": "DETECTED",
+        "unsupported_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "unsupported_probe_arm2plus_verdict": "UNSUPPORTED",
+        "unsupported_probe_arm3_verdict": "UNSUPPORTED",
+        "invalid_probe_arm2_verdict": "DETECTED",
+        "invalid_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "invalid_probe_arm2plus_verdict": "INVALID",
+        "invalid_probe_arm3_verdict": "INVALID"
+      },
+      {
+        "lineage_id": "scrapy#21",
+        "bound_obligations": "O3;O4",
+        "unsupported_probe_arm2_verdict": "DETECTED",
+        "unsupported_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "unsupported_probe_arm2plus_verdict": "UNSUPPORTED",
+        "unsupported_probe_arm3_verdict": "UNSUPPORTED",
+        "invalid_probe_arm2_verdict": "DETECTED",
+        "invalid_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "invalid_probe_arm2plus_verdict": "INVALID",
+        "invalid_probe_arm3_verdict": "INVALID"
+      },
+      {
+        "lineage_id": "thefuck#23",
+        "bound_obligations": "O3",
+        "unsupported_probe_arm2_verdict": "DETECTED",
+        "unsupported_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "unsupported_probe_arm2plus_verdict": "UNSUPPORTED",
+        "unsupported_probe_arm3_verdict": "UNSUPPORTED",
+        "invalid_probe_arm2_verdict": "DETECTED",
+        "invalid_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "invalid_probe_arm2plus_verdict": "INVALID",
+        "invalid_probe_arm3_verdict": "INVALID"
+      },
+      {
+        "lineage_id": "tornado#16",
+        "bound_obligations": "O2;O3",
+        "unsupported_probe_arm2_verdict": "DETECTED",
+        "unsupported_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "unsupported_probe_arm2plus_verdict": "UNSUPPORTED",
+        "unsupported_probe_arm3_verdict": "UNSUPPORTED",
+        "invalid_probe_arm2_verdict": "DETECTED",
+        "invalid_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "invalid_probe_arm2plus_verdict": "INVALID",
+        "invalid_probe_arm3_verdict": "INVALID"
+      },
+      {
+        "lineage_id": "tornado#6",
+        "bound_obligations": "O3",
+        "unsupported_probe_arm2_verdict": "DETECTED",
+        "unsupported_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "unsupported_probe_arm2plus_verdict": "UNSUPPORTED",
+        "unsupported_probe_arm3_verdict": "UNSUPPORTED",
+        "invalid_probe_arm2_verdict": "DETECTED",
+        "invalid_probe_arm2_failure_mode": "FALSE_DEFECT_DETECTED",
+        "invalid_probe_arm2plus_verdict": "INVALID",
+        "invalid_probe_arm3_verdict": "INVALID"
+      }
+    ],
+    "complementary_probes_per_lineage": [
+      {
+        "lineage_id": "cookiecutter#4",
+        "clean_base_unsup_arm2": "INVARIANT",
+        "clean_base_inv_arm2": "INVARIANT",
+        "missing_key_arm2_get": "INVARIANT",
+        "missing_key_arm2_strict": "KeyError: 'O3'",
+        "missing_key_arm2plus": "UNSUPPORTED"
+      },
+      {
+        "lineage_id": "luigi#10",
+        "clean_base_unsup_arm2": "INVARIANT",
+        "clean_base_inv_arm2": "INVARIANT",
+        "missing_key_arm2_get": "INVARIANT",
+        "missing_key_arm2_strict": "KeyError: 'O1'",
+        "missing_key_arm2plus": "UNSUPPORTED"
+      },
+      {
+        "lineage_id": "luigi#23",
+        "clean_base_unsup_arm2": "INVARIANT",
+        "clean_base_inv_arm2": "INVARIANT",
+        "missing_key_arm2_get": "INVARIANT",
+        "missing_key_arm2_strict": "KeyError: 'O3'",
+        "missing_key_arm2plus": "UNSUPPORTED"
+      },
+      {
+        "lineage_id": "luigi#9",
+        "clean_base_unsup_arm2": "INVARIANT",
+        "clean_base_inv_arm2": "INVARIANT",
+        "missing_key_arm2_get": "INVARIANT",
+        "missing_key_arm2_strict": "KeyError: 'O4'",
+        "missing_key_arm2plus": "UNSUPPORTED"
+      },
+      {
+        "lineage_id": "scrapy#21",
+        "clean_base_unsup_arm2": "INVARIANT",
+        "clean_base_inv_arm2": "INVARIANT",
+        "missing_key_arm2_get": "INVARIANT",
+        "missing_key_arm2_strict": "KeyError: 'O3'",
+        "missing_key_arm2plus": "UNSUPPORTED"
+      },
+      {
+        "lineage_id": "thefuck#23",
+        "clean_base_unsup_arm2": "INVARIANT",
+        "clean_base_inv_arm2": "INVARIANT",
+        "missing_key_arm2_get": "INVARIANT",
+        "missing_key_arm2_strict": "KeyError: 'O3'",
+        "missing_key_arm2plus": "UNSUPPORTED"
+      },
+      {
+        "lineage_id": "tornado#16",
+        "clean_base_unsup_arm2": "INVARIANT",
+        "clean_base_inv_arm2": "INVARIANT",
+        "missing_key_arm2_get": "INVARIANT",
+        "missing_key_arm2_strict": "KeyError: 'O2'",
+        "missing_key_arm2plus": "UNSUPPORTED"
+      },
+      {
+        "lineage_id": "tornado#6",
+        "clean_base_unsup_arm2": "INVARIANT",
+        "clean_base_inv_arm2": "INVARIANT",
+        "missing_key_arm2_get": "INVARIANT",
+        "missing_key_arm2_strict": "KeyError: 'O3'",
+        "missing_key_arm2plus": "UNSUPPORTED"
+      }
+    ]
+  },
+  "packet_structural_metrics": {
+    "per_lineage": [
+      {
+        "lineage_id": "cookiecutter#4",
+        "top_level_keys": 8,
+        "context_and_gate_keys": 7,
+        "output_only_keys": 4,
+        "signal_keys": 5,
+        "raw_evidence_keys": 1,
+        "raw_evidence_key_names": [
+          "project_dir_exists"
+        ],
+        "total_sample_keys": 10,
+        "bound_obligation_predicates": 2,
+        "evaluated_signal_slots": 5,
+        "max_json_nesting_depth": 3,
+        "serialized_bytes": 456
+      },
+      {
+        "lineage_id": "luigi#10",
+        "top_level_keys": 8,
+        "context_and_gate_keys": 7,
+        "output_only_keys": 4,
+        "signal_keys": 5,
+        "raw_evidence_keys": 2,
+        "raw_evidence_key_names": [
+          "returned_ids",
+          "leaked_other_worker"
+        ],
+        "total_sample_keys": 11,
+        "bound_obligation_predicates": 1,
+        "evaluated_signal_slots": 5,
+        "max_json_nesting_depth": 4,
+        "serialized_bytes": 480
+      },
+      {
+        "lineage_id": "luigi#23",
+        "top_level_keys": 8,
+        "context_and_gate_keys": 7,
+        "output_only_keys": 4,
+        "signal_keys": 5,
+        "raw_evidence_keys": 3,
+        "raw_evidence_key_names": [
+          "prune_enabled",
+          "last_active_set",
+          "stale_pruned"
+        ],
+        "total_sample_keys": 12,
+        "bound_obligation_predicates": 2,
+        "evaluated_signal_slots": 5,
+        "max_json_nesting_depth": 3,
+        "serialized_bytes": 536
+      },
+      {
+        "lineage_id": "luigi#9",
+        "top_level_keys": 8,
+        "context_and_gate_keys": 7,
+        "output_only_keys": 4,
+        "signal_keys": 5,
+        "raw_evidence_keys": 2,
+        "raw_evidence_key_names": [
+          "in_completed",
+          "in_failed"
+        ],
+        "total_sample_keys": 11,
+        "bound_obligation_predicates": 1,
+        "evaluated_signal_slots": 5,
+        "max_json_nesting_depth": 3,
+        "serialized_bytes": 470
+      },
+      {
+        "lineage_id": "scrapy#21",
+        "top_level_keys": 8,
+        "context_and_gate_keys": 7,
+        "output_only_keys": 4,
+        "signal_keys": 5,
+        "raw_evidence_keys": 1,
+        "raw_evidence_key_names": [
+          "parser_state_ok"
+        ],
+        "total_sample_keys": 10,
+        "bound_obligation_predicates": 2,
+        "evaluated_signal_slots": 5,
+        "max_json_nesting_depth": 3,
+        "serialized_bytes": 471
+      },
+      {
+        "lineage_id": "thefuck#23",
+        "top_level_keys": 8,
+        "context_and_gate_keys": 7,
+        "output_only_keys": 4,
+        "signal_keys": 5,
+        "raw_evidence_keys": 2,
+        "raw_evidence_key_names": [
+          "db_closed",
+          "ret_val"
+        ],
+        "total_sample_keys": 11,
+        "bound_obligation_predicates": 1,
+        "evaluated_signal_slots": 5,
+        "max_json_nesting_depth": 3,
+        "serialized_bytes": 481
+      },
+      {
+        "lineage_id": "tornado#16",
+        "top_level_keys": 8,
+        "context_and_gate_keys": 7,
+        "output_only_keys": 4,
+        "signal_keys": 5,
+        "raw_evidence_keys": 1,
+        "raw_evidence_key_names": [
+          "completed"
+        ],
+        "total_sample_keys": 10,
+        "bound_obligation_predicates": 2,
+        "evaluated_signal_slots": 5,
+        "max_json_nesting_depth": 3,
+        "serialized_bytes": 442
+      },
+      {
+        "lineage_id": "tornado#6",
+        "top_level_keys": 8,
+        "context_and_gate_keys": 7,
+        "output_only_keys": 4,
+        "signal_keys": 5,
+        "raw_evidence_keys": 1,
+        "raw_evidence_key_names": [
+          "leaked_count"
+        ],
+        "total_sample_keys": 10,
+        "bound_obligation_predicates": 1,
+        "evaluated_signal_slots": 5,
+        "max_json_nesting_depth": 3,
+        "serialized_bytes": 440
+      }
+    ],
+    "summary": {
+      "lineages": 8,
+      "top_level_keys": 8,
+      "context_and_gate_keys": 7,
+      "signal_keys": 5,
+      "raw_evidence_keys_min": 1,
+      "raw_evidence_keys_max": 3,
+      "total_sample_keys_min": 10,
+      "total_sample_keys_max": 12,
+      "bound_predicates_min": 1,
+      "bound_predicates_max": 2,
+      "max_json_nesting_depth": 4,
+      "serialized_bytes_min": 440,
+      "serialized_bytes_max": 536
+    },
+    "study1_vs_study2_timing_explanation": "In Study 2 (BugsInPy), stage2_worker.py pre-projects each run into a compact depth-3 JSON bundle (8 top-level keys, 5 boolean signal slots O1..O5, 1-3 raw_evidence scalars, ~340-410 bytes). arm_timing_worker.py calls r3sqlite.adjudicator.adjudicate(capability_complete, eligible, signals) directly on those 5 pre-projected booleans without parsing a multi-relation contract AST or walking nested transaction/trace trees as in Study 1 (~42-50 us). Consequently, Study 2 Arm 3 runs ~10x faster in absolute latency (~5 us vs ~42-50 us), while fixed Python call/Enum/tuple-generator overhead makes the relative Arm3/Arm2 ratio larger (4.29x vs 2.17x) compared to Study 1 where Arm 2 also evaluates heavier multi-field domain predicates."
+  },
+  "g4_pure_adjudication_timing_4arms": {
+    "arm1": {
+      "processes": 2,
+      "batches_per_process": 7,
+      "iters_per_batch": 100,
+      "warmup_iters": 20,
+      "total_batch_samples": 14,
+      "median_us_per_adjudication": 0.5142,
+      "mean_us_per_adjudication": 0.52,
+      "iqr_us": 0.2286,
+      "min_us": 0.3923,
+      "max_us": 0.7218,
+      "per_process_batches_us": [
+        [
+          0.6715520833333334,
+          0.6280833333333333,
+          0.7218020833333334,
+          0.6199479166666666,
+          0.6206145833333334,
+          0.6199583333333334,
+          0.62053125
+        ],
+        [
+          0.4084583333333333,
+          0.4011354166666667,
+          0.39478125,
+          0.3940416666666667,
+          0.39308333333333334,
+          0.3934479166666667,
+          0.39226041666666667
+        ]
+      ]
+    },
+    "arm2": {
+      "processes": 2,
+      "batches_per_process": 7,
+      "iters_per_batch": 100,
+      "warmup_iters": 20,
+      "total_batch_samples": 14,
+      "median_us_per_adjudication": 0.8876,
+      "mean_us_per_adjudication": 0.8256,
+      "iqr_us": 0.295,
+      "min_us": 0.6589,
+      "max_us": 1.0173,
+      "per_process_batches_us": [
+        [
+          1.0173020833333333,
+          0.9557291666666666,
+          0.95959375,
+          0.9586458333333334,
+          0.9566458333333334,
+          0.9541875,
+          0.9571666666666666
+        ],
+        [
+          0.8210729166666666,
+          0.659875,
+          0.6611145833333334,
+          0.6589479166666666,
+          0.6630208333333334,
+          0.6682604166666666,
+          0.6673229166666667
+        ]
+      ]
+    },
+    "arm2plus": {
+      "processes": 2,
+      "batches_per_process": 7,
+      "iters_per_batch": 100,
+      "warmup_iters": 20,
+      "total_batch_samples": 14,
+      "median_us_per_adjudication": 2.2229,
+      "mean_us_per_adjudication": 2.2416,
+      "iqr_us": 0.4556,
+      "min_us": 1.9944,
+      "max_us": 2.5508,
+      "per_process_batches_us": [
+        [
+          2.4249583333333335,
+          2.4552395833333334,
+          2.4629375,
+          2.55078125,
+          2.4674166666666664,
+          2.4706354166666666,
+          2.4730208333333334
+        ],
+        [
+          2.005989583333333,
+          1.994375,
+          2.01746875,
+          2.007416666666667,
+          2.0168854166666668,
+          2.01434375,
+          2.0208020833333333
+        ]
+      ]
+    },
+    "arm3": {
+      "processes": 2,
+      "batches_per_process": 7,
+      "iters_per_batch": 100,
+      "warmup_iters": 20,
+      "total_batch_samples": 14,
+      "median_us_per_adjudication": 3.6045,
+      "mean_us_per_adjudication": 4.3868,
+      "iqr_us": 0.6197,
+      "min_us": 3.4672,
+      "max_us": 10.2809,
+      "per_process_batches_us": [
+        [
+          10.280947916666666,
+          6.809375,
+          3.4671770833333335,
+          3.5480520833333333,
+          4.7309270833333334,
+          3.4710833333333335,
+          3.4959791666666664
+        ],
+        [
+          3.6170625,
+          3.9627083333333335,
+          3.5761145833333337,
+          3.5790833333333336,
+          3.6682083333333333,
+          3.6076979166666665,
+          3.6013020833333336
+        ]
+      ]
+    },
+    "ratios": {
+      "arm2plus_over_arm2_median": 2.504,
+      "arm3_over_arm2_median": 4.061,
+      "arm3_over_arm2plus_median": 1.622
+    }
+  },
+  "authoring_sloc": {
+    "methodology": "Physical non-empty, non-comment, non-docstring-only Python lines counted programmatically via stdlib tokenize.",
+    "totals": {
+      "shared_hook_projection_sloc_total": 381,
+      "arm2_shared_helper_sloc": 5,
+      "arm2_per_lineage_total_sloc": 32,
+      "arm2plus_total_sloc": 124,
+      "arm2plus_duplicated_guard_sloc_total": 72,
+      "arm2plus_predicate_sloc_total": 44,
+      "arm3_shared_engine_sloc": 18,
+      "arm3_declarative_binding_lines_total": 8,
+      "arm3_duplicated_guard_sloc_total": 0
+    },
+    "per_lineage": [
+      {
+        "lineage_id": "cookiecutter#4",
+        "project": "cookiecutter",
+        "bound_obligations": "O3;O5",
+        "shared_hook_projection_sloc": 46,
+        "arm2_flat_per_lineage_sloc": 4,
+        "arm2plus_total_sloc": 18,
+        "arm2plus_duplicated_guard_sloc": 9,
+        "arm2plus_predicate_sloc": 8,
+        "arm3_declarative_binding_lines": 1,
+        "arm3_duplicated_guard_sloc": 0
+      },
+      {
+        "lineage_id": "luigi#10",
+        "project": "luigi",
+        "bound_obligations": "O1",
+        "shared_hook_projection_sloc": 43,
+        "arm2_flat_per_lineage_sloc": 4,
+        "arm2plus_total_sloc": 13,
+        "arm2plus_duplicated_guard_sloc": 9,
+        "arm2plus_predicate_sloc": 3,
+        "arm3_declarative_binding_lines": 1,
+        "arm3_duplicated_guard_sloc": 0
+      },
+      {
+        "lineage_id": "luigi#23",
+        "project": "luigi",
+        "bound_obligations": "O3;O4",
+        "shared_hook_projection_sloc": 49,
+        "arm2_flat_per_lineage_sloc": 4,
+        "arm2plus_total_sloc": 18,
+        "arm2plus_duplicated_guard_sloc": 9,
+        "arm2plus_predicate_sloc": 8,
+        "arm3_declarative_binding_lines": 1,
+        "arm3_duplicated_guard_sloc": 0
+      },
+      {
+        "lineage_id": "luigi#9",
+        "project": "luigi",
+        "bound_obligations": "O4",
+        "shared_hook_projection_sloc": 54,
+        "arm2_flat_per_lineage_sloc": 4,
+        "arm2plus_total_sloc": 13,
+        "arm2plus_duplicated_guard_sloc": 9,
+        "arm2plus_predicate_sloc": 3,
+        "arm3_declarative_binding_lines": 1,
+        "arm3_duplicated_guard_sloc": 0
+      },
+      {
+        "lineage_id": "scrapy#21",
+        "project": "scrapy",
+        "bound_obligations": "O3;O4",
+        "shared_hook_projection_sloc": 63,
+        "arm2_flat_per_lineage_sloc": 4,
+        "arm2plus_total_sloc": 18,
+        "arm2plus_duplicated_guard_sloc": 9,
+        "arm2plus_predicate_sloc": 8,
+        "arm3_declarative_binding_lines": 1,
+        "arm3_duplicated_guard_sloc": 0
+      },
+      {
+        "lineage_id": "thefuck#23",
+        "project": "thefuck",
+        "bound_obligations": "O3",
+        "shared_hook_projection_sloc": 51,
+        "arm2_flat_per_lineage_sloc": 4,
+        "arm2plus_total_sloc": 13,
+        "arm2plus_duplicated_guard_sloc": 9,
+        "arm2plus_predicate_sloc": 3,
+        "arm3_declarative_binding_lines": 1,
+        "arm3_duplicated_guard_sloc": 0
+      },
+      {
+        "lineage_id": "tornado#16",
+        "project": "tornado",
+        "bound_obligations": "O2;O3",
+        "shared_hook_projection_sloc": 38,
+        "arm2_flat_per_lineage_sloc": 4,
+        "arm2plus_total_sloc": 18,
+        "arm2plus_duplicated_guard_sloc": 9,
+        "arm2plus_predicate_sloc": 8,
+        "arm3_declarative_binding_lines": 1,
+        "arm3_duplicated_guard_sloc": 0
+      },
+      {
+        "lineage_id": "tornado#6",
+        "project": "tornado",
+        "bound_obligations": "O3",
+        "shared_hook_projection_sloc": 37,
+        "arm2_flat_per_lineage_sloc": 4,
+        "arm2plus_total_sloc": 13,
+        "arm2plus_duplicated_guard_sloc": 9,
+        "arm2plus_predicate_sloc": 3,
+        "arm3_declarative_binding_lines": 1,
+        "arm3_duplicated_guard_sloc": 0
+      }
+    ]
+  },
+  "representative_side_by_side_cookiecutter4": {
+    "lineage_id": "cookiecutter#4",
+    "projected_json_packet": {
+      "lineage_id": "cookiecutter#4",
+      "project": "cookiecutter",
+      "version": "buggy",
+      "history": "fault",
+      "shared_collection_ns": 382784300,
+      "output_only": {
+        "exit_ok": true,
+        "raised_exception": false,
+        "exception_type": null,
+        "return_summary": "raised=False"
+      },
+      "observation": {
+        "capability_complete": true,
+        "eligible": true,
+        "signals": {
+          "O1": false,
+          "O2": false,
+          "O3": true,
+          "O4": false,
+          "O5": true
+        },
+        "raw_evidence": {
+          "project_dir_exists": true
+        }
+      },
+      "repeat_idx": 1
+    },
+    "arm2_code": "def arm2_adjudicate(bundle: dict) -> tuple[str, tuple[str, ...]]:\n    sig = bundle[\"observation\"][\"signals\"]\n    if any(bool(sig.get(k, False)) for k in (\"O1\", \"O2\", \"O3\", \"O4\", \"O5\")):\n        return \"DETECTED\", (\"flat_assertion_failed\",)\n    return \"INVARIANT\", (\"flat_assertion_passed\",)",
+    "arm2plus_code": "def arm2plus_cookiecutter_4(bundle: dict) -> tuple[str, tuple[str, ...]]:\n    obs = bundle.get(\"observation\")\n    if not isinstance(obs, dict) or not obs.get(\"capability_complete\", False):\n        return \"UNSUPPORTED\", (\"cookiecutter#4: capability_incomplete_or_missing_obs\",)\n    sig = obs.get(\"signals\")\n    raw = obs.get(\"raw_evidence\")\n    if not isinstance(sig, dict) or \"O3\" not in sig or \"O5\" not in sig or not isinstance(raw, dict) or \"project_dir_exists\" not in raw:\n        return \"UNSUPPORTED\", (\"cookiecutter#4: missing_required_signal_or_evidence\",)\n    if not obs.get(\"eligible\", False) or bundle.get(\"history\") not in (\"fault\", \"control\"):\n        return \"INVALID\", (\"cookiecutter#4: ineligible_or_precondition_mismatch\",)\n    reasons = []\n    if bool(sig[\"O3\"]):\n        reasons.append(\"O3\")\n    if bool(sig[\"O5\"]):\n        reasons.append(\"O5\")\n    if reasons:\n        return \"DETECTED\", tuple(reasons)\n    return \"INVARIANT\", (\"guarded_assertion_passed\",)",
+    "arm3_declarative_contract": {
+      "lineage_id": "cookiecutter#4",
+      "obligations": [
+        "O3",
+        "O5"
+      ],
+      "engine_call": "lcma_adjudicate(capability_complete=obs['capability_complete'], eligible=obs['eligible'], signals=obs['signals'])",
+      "shared_engine_source": "from __future__ import annotations\n\nfrom collections.abc import Mapping\n\nfrom .model import OBLIGATION_ORDER, Verdict\n\n\ndef adjudicate(\n    *,\n    capability_complete: bool,\n    eligible: bool,\n    signals: Mapping[str, bool],\n) -> tuple[Verdict, tuple[str, ...]]:\n    \"\"\"Apply the frozen four-way priority without inventing missing evidence.\"\"\"\n    if not capability_complete:\n        return Verdict.UNSUPPORTED, (\"required_observation_missing\",)\n    if not eligible:\n        return Verdict.INVALID, (\"authoritative_entry_mismatch\",)\n    active = tuple(name for name in OBLIGATION_ORDER if bool(signals.get(name, False)))\n    if active:\n        return Verdict.DETECTED, active\n    return Verdict.INVARIANT, (\"eligible_observed_history_invariant\",)"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "population_unmatched_bugs": 451,
+  "sample_size": 50,
+  "sampling_fraction": 0.1109,
+  "prng_seed": 20261212,
+  "non_lifecycle_bugs": 48,
+  "lifecycle_fn_candidates": 2,
+  "fn_rate": 0.04,
+  "clopper_pearson_95ci": [
+    0.0049,
+    0.1371
+  ],
+  "fn_lineages": [
+    "scrapy#28",
+    "tornado#14"
+  ],
+  "estimated_missed_across_451": 18.0,
+  "notes": "Includes 1 clear O1 ownership guard (tornado#14) and 1 persistence-reload initialization defect (scrapy#28)."
+}

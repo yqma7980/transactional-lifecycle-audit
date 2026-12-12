@@ -1,0 +1,246 @@
+{
+  "task_id": "TASK-0010",
+  "route": "Route B — BugsInPy Cross-Project Lifecycle Contract Admission & 3-Arm Empirical Study",
+  "provenance": {
+    "bugsinpy_repo": "https://github.com/soarsmu/bugsinpy",
+    "bugsinpy_commit": "11c5f1eea954a42132cfd06bf257766a7963e0fd",
+    "lcma_repo": "https://github.com/yqma7980/transactional-lifecycle-audit",
+    "lcma_tag": "v6.0.0",
+    "lcma_commit": "3da104ca3dda1e89989430fbdfd0504141b001d6",
+    "screen_script_sha256": "801f6871c8301d6698f5ce2727873cf7cdbe9ddd52ea2f248a87c67443b11826"
+  },
+  "stage1_screening": {
+    "excluded_projects": [
+      "django",
+      "celery"
+    ],
+    "total_projects_scanned": 17,
+    "total_bugs_scanned": 501,
+    "not_screened_no_keyword": 451,
+    "keyword_matched_candidates": 50,
+    "gate2_contract_binding_hold": 38,
+    "gate1_env_hold": 4,
+    "gate1_env_hold_ids": [
+      "keras#21",
+      "keras#29",
+      "keras#41",
+      "tornado#3"
+    ],
+    "admitted_lineage_count": 8,
+    "admitted_project_count": 5,
+    "admitted_by_project": {
+      "cookiecutter": 1,
+      "luigi": 3,
+      "scrapy": 1,
+      "thefuck": 1,
+      "tornado": 2
+    },
+    "admitted_lineages": [
+      {
+        "lineage_id": "cookiecutter#4",
+        "obligations": "O3;O5"
+      },
+      {
+        "lineage_id": "luigi#9",
+        "obligations": "O4"
+      },
+      {
+        "lineage_id": "luigi#10",
+        "obligations": "O1"
+      },
+      {
+        "lineage_id": "luigi#23",
+        "obligations": "O3;O4"
+      },
+      {
+        "lineage_id": "scrapy#21",
+        "obligations": "O3;O4"
+      },
+      {
+        "lineage_id": "thefuck#23",
+        "obligations": "O3"
+      },
+      {
+        "lineage_id": "tornado#6",
+        "obligations": "O3"
+      },
+      {
+        "lineage_id": "tornado#16",
+        "obligations": "O2;O3"
+      }
+    ],
+    "baseline_threshold_met": true
+  },
+  "stage2_empirical_study": {
+    "design": "8 admitted lineages x 2 versions (buggy, fixed) x 2 histories (fault, control) x 3 fresh subprocesses = 96 native runs",
+    "total_native_runs": 96,
+    "shared_collection_time_ms": {
+      "median_ms": 283.27,
+      "mean_ms": 409.371,
+      "min_ms": 114.259,
+      "max_ms": 1758.457
+    },
+    "arm_aggregates": {
+      "Arm1_OutputOnly": {
+        "buggy_fault_detected": 6,
+        "buggy_fault_total": 24,
+        "fixed_fault_false_pos": 0,
+        "fixed_fault_total": 24,
+        "control_false_pos": 0,
+        "control_total": 48,
+        "silent_buggy_fault_detected": 0,
+        "silent_buggy_fault_total": 18,
+        "repeat_determinism_pass": 32,
+        "lineage_version_history_groups": 32,
+        "tpr_buggy_fault": 0.25,
+        "fpr_fixed_fault": 0.0,
+        "fpr_control": 0.0,
+        "silent_buggy_fault_recall": 0.0
+      },
+      "Arm2_EqualInfoRichAssert": {
+        "buggy_fault_detected": 24,
+        "buggy_fault_total": 24,
+        "fixed_fault_false_pos": 0,
+        "fixed_fault_total": 24,
+        "control_false_pos": 0,
+        "control_total": 48,
+        "silent_buggy_fault_detected": 18,
+        "silent_buggy_fault_total": 18,
+        "repeat_determinism_pass": 32,
+        "lineage_version_history_groups": 32,
+        "tpr_buggy_fault": 1.0,
+        "fpr_fixed_fault": 0.0,
+        "fpr_control": 0.0,
+        "silent_buggy_fault_recall": 1.0
+      },
+      "Arm3_LCMA_v6": {
+        "buggy_fault_detected": 24,
+        "buggy_fault_total": 24,
+        "fixed_fault_false_pos": 0,
+        "fixed_fault_total": 24,
+        "control_false_pos": 0,
+        "control_total": 48,
+        "silent_buggy_fault_detected": 18,
+        "silent_buggy_fault_total": 18,
+        "repeat_determinism_pass": 32,
+        "lineage_version_history_groups": 32,
+        "tpr_buggy_fault": 1.0,
+        "fpr_fixed_fault": 0.0,
+        "fpr_control": 0.0,
+        "silent_buggy_fault_recall": 1.0
+      }
+    },
+    "non_degeneracy_4tier_probe": {
+      "total_lineages_probed": 8,
+      "results": {
+        "Arm2_EqualInfoRichAssert": {
+          "unsupported_correct": 0,
+          "invalid_correct": 0
+        },
+        "Arm3_LCMA_v6": {
+          "unsupported_correct": 8,
+          "invalid_correct": 8
+        }
+      }
+    },
+    "g4_pure_adjudication_timing": {
+      "arm1": {
+        "processes": 2,
+        "batches_per_process": 7,
+        "iters_per_batch": 100,
+        "warmup_iters": 20,
+        "total_batch_samples": 14,
+        "median_us_per_adjudication": 0.6882,
+        "mean_us_per_adjudication": 0.6121,
+        "iqr_us": 0.2384,
+        "min_us": 0.4078,
+        "max_us": 0.9392,
+        "per_process_batches_us": [
+          [
+            0.9391979166666666,
+            0.7423229166666666,
+            0.5763020833333333,
+            0.45708333333333334,
+            0.4119791666666667,
+            0.4348333333333333,
+            0.4077604166666667
+          ],
+          [
+            0.4645416666666667,
+            0.6899270833333334,
+            0.6883125,
+            0.6899583333333333,
+            0.68975,
+            0.6880729166666666,
+            0.68878125
+          ]
+        ]
+      },
+      "arm2": {
+        "processes": 2,
+        "batches_per_process": 7,
+        "iters_per_batch": 100,
+        "warmup_iters": 20,
+        "total_batch_samples": 14,
+        "median_us_per_adjudication": 1.1878,
+        "mean_us_per_adjudication": 1.1197,
+        "iqr_us": 0.7152,
+        "min_us": 0.7184,
+        "max_us": 1.561,
+        "per_process_batches_us": [
+          [
+            1.4566145833333333,
+            1.44603125,
+            1.44903125,
+            1.5609895833333332,
+            1.4421041666666667,
+            1.4480833333333332,
+            1.4446458333333332
+          ],
+          [
+            0.9334583333333334,
+            0.8473958333333333,
+            0.7184375,
+            0.7331979166666667,
+            0.7253333333333334,
+            0.73296875,
+            0.7381145833333334
+          ]
+        ]
+      },
+      "arm3": {
+        "processes": 2,
+        "batches_per_process": 7,
+        "iters_per_batch": 100,
+        "warmup_iters": 20,
+        "total_batch_samples": 14,
+        "median_us_per_adjudication": 5.0983,
+        "mean_us_per_adjudication": 5.2609,
+        "iqr_us": 1.5067,
+        "min_us": 3.4857,
+        "max_us": 6.6955,
+        "per_process_batches_us": [
+          [
+            5.089302083333333,
+            5.043364583333333,
+            4.881416666666667,
+            3.4856666666666665,
+            3.7303645833333334,
+            5.739208333333333,
+            4.588375
+          ],
+          [
+            6.105114583333333,
+            6.0625,
+            6.01559375,
+            6.695510416666667,
+            4.5006458333333335,
+            5.10721875,
+            6.60896875
+          ]
+        ]
+      },
+      "arm3_over_arm2_median_ratio": 4.292
+    }
+  }
+}

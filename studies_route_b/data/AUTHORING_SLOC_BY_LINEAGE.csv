@@ -1,0 +1,9 @@
+lineage_id,project,bound_obligations,shared_hook_projection_sloc,arm2_flat_per_lineage_sloc,arm2plus_total_sloc,arm2plus_duplicated_guard_sloc,arm2plus_predicate_sloc,arm3_declarative_binding_lines,arm3_duplicated_guard_sloc
+cookiecutter#4,cookiecutter,O3;O5,46,4,18,9,8,1,0
+luigi#10,luigi,O1,43,4,13,9,3,1,0
+luigi#23,luigi,O3;O4,49,4,18,9,8,1,0
+luigi#9,luigi,O4,54,4,13,9,3,1,0
+scrapy#21,scrapy,O3;O4,63,4,18,9,8,1,0
+thefuck#23,thefuck,O3,51,4,13,9,3,1,0
+tornado#16,tornado,O2;O3,38,4,18,9,8,1,0
+tornado#6,tornado,O3,37,4,13,9,3,1,0
